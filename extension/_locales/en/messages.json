@@ -1,0 +1,18 @@
+{
+  "name": { "message": "PageStitch" },
+  "description": { "message": "Right-click a Next link to load the following pages into the same tab." },
+  "menu_all": { "message": "Load all pages" },
+  "menu_limit": { "message": "Load $1 pages" },
+  "menu_slides": { "message": "Slideshow" },
+  "menu_immediately": { "message": "No delay" },
+  "menu_seconds": { "message": "Every $1 seconds" },
+  "menu_stop": { "message": "Stop loading pages" },
+  "title_unlimited": { "message": "($1) PageStitch is loading..." },
+  "title_limited": { "message": "($1 of $2) PageStitch is loading..." },
+  "note_end": { "message": "PageStitch: no more pages. Pages added: $1" },
+  "note_limit": { "message": "PageStitch: done. Pages added: $1" },
+  "note_stopped": { "message": "PageStitch: stopped. Pages added: $1" },
+  "note_failed": { "message": "PageStitch: the next page would not load. Pages added: $1" },
+  "note_unusable": { "message": "PageStitch cannot follow this link. Use a Next or page-number link on the same site." },
+  "note_error": { "message": "PageStitch ran into a problem and stopped." }
+}
