@@ -10,6 +10,10 @@ PageStitch is a Manifest V3 rewrite of the Firefox add-on Re-Pagination. `extens
 - `npm run test:browser`: full tests in the installed Chrome, Edge, Brave, Opera and Firefox, in parallel with throwaway profiles. Some only: `npm run test:browser firefox chrome`
 - `node test/live.js <name>`: the real extension on a real site, in Firefox. Sites other than Google are defined in `test/live.local.json`, which is private: never commit it or name its sites in committed files. Set `SHOTS=<folder>` for a screenshot. Google shows automated browsers a CAPTCHA, so check it by hand.
 
+## Firefox release
+
+Raise `version` in `extension/manifest.json`, keep the add-on ID, then run `npx web-ext lint --source-dir extension` and `npx web-ext build --source-dir extension --artifacts-dir dist`. The user uploads the zip to addons.mozilla.org as "On your own" (unlisted), Firefox desktop only, and installs the signed `.xpi`. There are no automatic updates.
+
 ## Architecture
 
 - `background.js` builds the menu. On a click it injects `finder.js` and `stitcher.js` into that frame, then calls `PageStitch.start`. There are no permanent content scripts or host permissions: the menu click grants `activeTab`. The worker can be shut down at any time, so running tabs are kept in `storage.session`.

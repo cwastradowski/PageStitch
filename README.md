@@ -1,7 +1,7 @@
 # PageStitch
 
 Right-click a **Next** or page-number link and load the following pages into the same tab.
-Works in Chrome, Edge, Brave, Opera and other Chromium browsers (version 121 or later), and Firefox 140 or later.
+Works in Chrome, Edge, Brave, Opera, Vivaldi and other Chromium browsers (version 121 or later), and Firefox 140 or later.
 
 ## Install
 
